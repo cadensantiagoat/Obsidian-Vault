@@ -58,6 +58,8 @@ updated: 12/10/2026, 17:55
 	- Encoder: bad at open generation
 	- Decoder: can't see future tokens
 	- End-Dec: has higher complexity and training overhead and also splits total parameter budget in half
+### <b><u>CLS Token in BERT</u></b>
+
 
 
 
