@@ -21,6 +21,7 @@ updated: 12/10/2026, 17:55
 
 ###  Notes
 *explain each topic group in your own words: what it is, why it exists, its trade-off, an example*
+## Day 1
 ### <b><u>Purpose of Large Scale Pretraining</u></b>
 - what it is: training a neural network to perform language modeling on a large data set
 - why it exists: allows the models to generalize better, initializes parameters, saves the networks parameters
@@ -74,6 +75,8 @@ updated: 12/10/2026, 17:55
 - trade-off: 
 	- T5 Prefix: trades flexibility for parameter efficiency
 	- GPT ICL: higher compute but is more adaptable
+## Day 2
+
 
 ---
 
