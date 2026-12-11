@@ -94,8 +94,18 @@ updated: 12/10/2026, 17:55
 	- BitFit: fine-tunes only the bias terms
 	- IA^3: learns a small learning scaling factor and applies it to attention and feed-forward outputs
 - why it exists:
-	- Adapter tuning: lightweight and efficient
-	- prefix-tuning: doesn't change the mode
+	- Adapter tuning: modular and efficient
+	- prefix-tuning: lightweight and good at text generation tasks
+	- LoRA: good trade off of performance and efficiency and is easier than prefix-tuning
+	- BitFit: extremely simple and surprisingly effective
+	- IA^3: simple to implement since no new matrices or added tokens are needed
+- trade-off:
+	- prefix-tuning: can tune only 0.1% of parameters
+	- LoRA: may not be enough for complex tasks and you have to choose what the low ranks are
+	- BitFit: less flexible for complex tasks and works best with a well pretrained model
+	- IA^3: not very effective for complex tasks
+### <b><u>Instruction Fine-tuning</u></b>
+
 
 
 ---
