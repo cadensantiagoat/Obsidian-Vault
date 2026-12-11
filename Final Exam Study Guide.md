@@ -58,11 +58,19 @@ updated: 12/10/2026, 17:55
 	- Encoder: bad at open generation
 	- Decoder: can't see future tokens
 	- End-Dec: has higher complexity and training overhead and also splits total parameter budget in half
+- example:
+	- 
 ### <b><u>CLS Token in BERT</u></b>
-
-
-
-
+- what it is: CLS is a special token placed at the beginning of the chunk to predict whether one chunk follows another or not
+- why it exists: it exists to do NSP pre-training to understand the bidirectional context of the chunk
+- trade off: it can't generate text due to bi-directionality
+### <b><u>T5 prefixes vs GPT Prompting</u></b>
+- what it is:
+	- T5 Prefix: a specific token added to an input to increase a model's understanding during training or inference. this affects the model's parameters
+	- GPT in-context learning: similar to T5 Prefix where it learns through examples but it occurs during inference. this does not affect the model's parameters
+- why it exists: 
+	- T5 Prefix: increases a model's understanding
+	- GPT in-context learning: increases the model's understanding by seeing the example and uses it's pre-existing knowledge to generate a more accurate answer at inference time
 
 ---
 
