@@ -55,7 +55,9 @@ updated: 12/10/2026, 17:55
 	- Decoder: for language modeling to generate text
 	- Enc-Dec: was found to be better than just decoder
 - trade-off: 
-	- 
+	- Encoder: bad at open generation
+	- Decoder: can't see future tokens
+	- End-Dec: has higher complexity and training overhead and also splits total parameter budget in half
 
 
 
