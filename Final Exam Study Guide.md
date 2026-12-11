@@ -86,8 +86,11 @@ updated: 12/10/2026, 17:55
 - trade-off: 
 	- Full FT: memory intensive, expensive, takes a lot of time
 	- PEFT: tasks can be underfit
-### <b><u>Adapters, prefix-tuning, LoRA, BitFit, IA^3</u></b>
-
+### <b><u>Adapters, prefix-tuning, Low-Rank , BitFit, IA^3</u></b>
+- what it is:
+	- Adapter tuning: adding small layers into the transformer block called adapters and they are the only layers trained with new data
+	- prefix-tuning: virtual vectors in the input or attention layers to the model that are invisible and tunes the model without changing the weights
+	- 
 
 
 ---
