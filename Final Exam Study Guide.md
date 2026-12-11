@@ -76,6 +76,18 @@ updated: 12/10/2026, 17:55
 	- T5 Prefix: trades flexibility for parameter efficiency
 	- GPT ICL: higher compute but is more adaptable
 ## Day 2
+### <b><u>Full Finetuning vs Parameter Efficient Tuning</u></b>
+- what it is: 
+	- Full FT: fine tune every parameter in a pretrained model
+	- PEFT: lightweight finetuning method that adapts pretrained models in a constrained way
+- why it exists: 
+	- Full FT: works well
+	- PEFT reduces cost and time and has less overfitting and more efficient inference
+- trade-off: 
+	- Full FT: memory intensive, expensive, takes a lot of time
+	- PEFT: tasks can be underfit
+### <b><u>Adapters, prefix-tuning, LoRA, BitFit, IA^3</u></b>
+
 
 
 ---
