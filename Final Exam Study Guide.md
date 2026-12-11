@@ -73,7 +73,7 @@ updated: 12/10/2026, 17:55
 	- GPT in-context learning: increases the model's understanding by seeing the example and uses it's pre-existing knowledge to generate a more accurate answer at inference time
 - trade-off: 
 	- T5 Prefix: trades flexibility for parameter efficiency
-	- 
+	- GPT ICL: higher compute but is more adaptable
 
 ---
 
