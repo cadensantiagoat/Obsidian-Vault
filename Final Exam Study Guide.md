@@ -105,10 +105,42 @@ updated: 12/10/2026, 17:55
 	- BitFit: less flexible for complex tasks and works best with a well pretrained model
 	- IA^3: not very effective for complex tasks
 ### <b><u>Instruction Fine-tuning</u></b>
-
-
-
----
+- what it is: training a pretrained model to follow human-written instructions. it adjusts model parameters to improve following instructions
+- why it exists: train to answer questions, summarize, classify and perform general-purpose or domain specific tasks. teaches model to learn language
+- trade-off: expensive to collect ground-truth data for tasks and there are knowledge limitations. 
+### <b><u>RLFH (reinforcement learning from human feedback)</u></b>
+- training a model with reinforcement learning but with a model of human preferences. we use a reward model that is trained on a dataset of human comparisons
+- why it exists: to train our LM to maximize expected reward based off of human preferences
+- trade-off: human in the loop is expensive and human judgements are noisy or mis-calibrated
+### <b><u>Pros/Cons of fine-tuning</u></b>
+- pros: 
+	- more efficient computation for tuned tasks
+	- can make models more suited for specified objectives
+- cons: 
+	- expensive and resource intensive
+	- model may overwrite general knowledge learned during training
+	- overfitting/bias
+	- model's knowledge can freeze after tuning
+### <b><u>RAG</u></b>
+- what it is: technique that combines retrieval and generation models to enhance LLM capabilities. It retrieves relevant information and then generates output that takes into account the model's own internal knowledge and incorporates relevant information from retrieved documents
+- why it exists: it doesn't suffer from the problems of finetuning. Uses less resources and more efficient. it deals with knowledge limitation and improves accuracy
+- trade-off: 
+### <b><u>How LLMs understand questions</u></b>
+1. tokenize user's question
+2. neural network processing
+	- identify the semantic relationships
+	- construct internal representation that captures the info to answer question
+3. contextual reasoning and computation
+4. probability distribution over next tokens
+5. token generation 
+6. final response
+### <b><u>Hallucination Causes and Fixes</u></b>
+- what it is: LLMs generate next word based  on likelihood and not based on fact-checking
+- LLMs don't know facts and instead encode patterns of text
+- to reduce:
+	- fine-tune with factually correct data
+	- RAG
+	- post-generation fact checking --
 
 > [!question] Confusions & Questions
 > - 
