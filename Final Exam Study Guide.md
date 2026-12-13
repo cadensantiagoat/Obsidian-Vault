@@ -184,6 +184,22 @@ updated: 12/10/2026, 17:55
 - why it exists: it increases the speed of developing built-in tools and has easier error handling and integration/production deployment
 - trade-off: less control and framework abstractions can hide what's actually happening
 ### <b><u>Reasoning Patterns</u></b>
+- CoT: a single pass reason for general problem solving
+- ReAct: reason + act(tool use) used for dynamic, uncertain environments
+- ReWOO: plan first, then execute used for predictable, structured workflows
+- Tree-of-Thought: Branch exploration used for search and optimization
+- Graph-of-Thought: interconnected reasoning for complex designs and synthesis
+- Algorithm-of-Thought: follows an explicit algorithm used for problems with known procedures
+### <b><u>QA Systems & Info Sources</u></b>
+- what it is: answers the questions posed by humans in natural language
+- why it exists: lots of practical applications since people ask a lot of questions
+- trade-off: various information sources, various questions and answer types and it is difficult to come up with answers with the flexibility and ambiguity of human language. 
+### <b><u>QA Pipeline, Question Understanding, Answer generation</u></b>
+- what it is: 
+	1. Understand Questions
+	2. Locate and extract relevant information
+	3. Generate answers
+- why it exists: 
 
 
 > [!question] Confusions & Questions
