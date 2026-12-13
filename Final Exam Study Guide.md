@@ -200,6 +200,21 @@ updated: 12/10/2026, 17:55
 	2. Locate and extract relevant information
 	3. Generate answers
 - why it exists: 
+	- understand what is being asked, what type of answer is expected, and the constraints
+	- Closed-domain QA/Open-domain QA
+	- select from multiple options and produce an answer
+### <b><u>Semantic search vs IR; IR vs IE</u></b>
+- what it is: 
+	- Information Retrieval: keyword based document search in a search engine
+	- semantic search: combines keyword and semantic distance calculation
+	- Information Extraction: extract meaningful and structured information from unstructured or semi-structured data
+### <b><u>QA approaches, Traditional NLP tasks, LLM-based QA</u></b>
+- methods and techniques
+	- rule-based matching
+	- traditional ML
+	- embedded-based semantic similarity
+	- Transformer models
+	- LLMs
 
 
 > [!question] Confusions & Questions
