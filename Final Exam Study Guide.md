@@ -140,7 +140,18 @@ updated: 12/10/2026, 17:55
 - to reduce:
 	- fine-tune with factually correct data
 	- RAG
-	- post-generation fact checking --
+	- post-generation fact checking
+## Day 3
+### <b><u>Intelligent Agents vs Traditional AI</u></b>
+- what is is: agents are anything that can perceive its environment through sensors and acting upon the environment through actuators
+- why it exists: User's problems can be solved autonomously with little human intervention
+- trade-off: 
+	- traditional agents: rule based and used mainly for task automation and can't handle uncertainty
+	- expensive and difficult to develop
+### <b><u>LLMs as agent foundation, building agents</u></b>
+- what it is: using LLM models as the primary engine of an agent
+- why it exists: LLMs have natural language understanding meaning that they can have context-aware planning and they have both general and domain specific knowledge
+- trade-off: 
 
 > [!question] Confusions & Questions
 > - 
