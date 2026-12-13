@@ -151,7 +151,28 @@ updated: 12/10/2026, 17:55
 ### <b><u>LLMs as agent foundation, building agents</u></b>
 - what it is: using LLM models as the primary engine of an agent
 - why it exists: LLMs have natural language understanding meaning that they can have context-aware planning and they have both general and domain specific knowledge
+- trade-off: LLM only not sufficient since there are no persistent goals, memory, or actions
+### <b><u>Autonomy & Alignment</u></b>
+- what it is: it's when the agent can perceive, plan, reason, execute, and learn for a specific goal without human intervention
+- why it exists: to create end-to-end autonomous workflows that enable the agent lifecycle
 - trade-off: 
+### <b><u>Cognitive Loop</u></b>
+- what it is: 
+	- Percept: collect inputs from the environment
+	- Think/Reason: interpret data and select action
+	- Act: execute action in environment
+	- Learn/Adapt: improve performance based on feedback
+- why it exists: it exists as the agent's decision making answers "what should i do"
+### <b><u>Agentic AI Systems</u></b>
+- what it is: systems based on intelligent agents
+- why it exists: this is because complex tasks and workflows require all possible AI capabilities so we combine them so that they are autonomous end-to-end
+### <b><u>Agentic vs Traditional Workflows</u></b>
+- what it is: 
+	- traditional: rigid and rule base with no room for adaptation. 
+	- agentic: can adapt and leverage autonomous agents to perceive, reason, learn, and execute. it is dynamic and iterative
+- why it exists: it exists to be able to adapt to real time business needs and to be able to achieve the desired outcome despite unexpected situations
+
+
 
 > [!question] Confusions & Questions
 > - 
