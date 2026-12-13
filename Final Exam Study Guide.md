@@ -171,7 +171,19 @@ updated: 12/10/2026, 17:55
 	- traditional: rigid and rule base with no room for adaptation. 
 	- agentic: can adapt and leverage autonomous agents to perceive, reason, learn, and execute. it is dynamic and iterative
 - why it exists: it exists to be able to adapt to real time business needs and to be able to achieve the desired outcome despite unexpected situations
-
+### <b><u>Multi-agent systems</u></b>
+- what it is: different agents using different reasoning methods
+- why it exists: enables distributed intelligence to achieve individual or group goals
+- trade-off: complex interactions and predicting behaviors is difficult
+### <b><u>Frameworks</u></b>
+- what it is: used to create agents/LLMs and to provide the basic structure and modules
+	- LangChain/LangGraph: standardizes building LLM powered applications and allows LLM to connect to other components
+	- CrewAI: agents are structured like human teams
+	- ADK: multi language and multimodal support
+	- Claude SDK: managed query() loop with prebuilt and custom tools and has subagents and sessions
+- why it exists: it increases the speed of developing built-in tools and has easier error handling and integration/production deployment
+- trade-off: less control and framework abstractions can hide what's actually happening
+### <b><u>Reasoning Patterns</u></b>
 
 
 > [!question] Confusions & Questions
