@@ -215,6 +215,12 @@ updated: 12/10/2026, 17:55
 	- embedded-based semantic similarity
 	- Transformer models
 	- LLMs
+- traditional NLP tasks
+	- understand the questions
+	- IR/IE
+	- reading comprehension
+	- natural language generation
+- LLM based 
 
 
 > [!question] Confusions & Questions
