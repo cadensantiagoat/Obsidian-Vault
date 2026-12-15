@@ -301,7 +301,23 @@ updated: 12/10/2026, 17:55
 - Web Ontology Language (OWL) defines meaning, reasoner infers facts
 - SPARQL queries results
 ### <b><u>Ontologies -> KBs, DB vs KB, standards</u></b>
-- what it is: Knowledge bases
+- what it is: Knowledge bases are a structured repository of facts and relationships 
+- why it exists: for NLP to query it in order to understand language
+### <b><u>RDF triples, components, serializations, datasets</u></b>
+- what it is: 
+	- Resource Description Frameworks: represent, interlink, and share structured data across the web. RDF triples cover (subject, predicate, object)
+	- RDF datasets: a collection of RDF graphs that contain information from multiple sources
+	- Serializations:
+		- Turtle: human readable, concise syntax
+		- JSON-LD: standard JSON extended 
+		- RDF/XML: original XML-based syntax
+		- N-Triples: line-separated statements ideal for large-scale data ingestion
+- why it exists: it structures information as a directed graph of interconnected statements
+### <b><u>RDFS</u></b>
+- what it is: RDF Schema which is a semantic extension of RDF that provides arbitrary graph facts and allows defining classes, subclasses, and property relationships
+- why it exists: it not only stores data but describes the relationships between entities. it also allows inference systems to deduce new facts logically due to semantic expressiveness. 
+### <b><u>DL vs FOL, components, DL family (ALC, SHOIN...)</u></b>
+
 
 > [!question] Confusions & Questions
 > - 
