@@ -301,7 +301,7 @@ updated: 12/10/2026, 17:55
 - Web Ontology Language (OWL) defines meaning, reasoner infers facts
 - SPARQL queries results
 ### <b><u>Ontologies -> KBs, DB vs KB, standards</u></b>
-
+- what it is: Knowledge bases
 
 > [!question] Confusions & Questions
 > - 
