@@ -222,8 +222,69 @@ updated: 12/10/2026, 17:55
 	- natural language generation
 - LLM based 
 ## Day 4
-
-
+### <b><u>Neural RC, Attention (Attentive Reader, BiDAF)</u></b>
+- what it is: the modern methods of reading comprehension. This uses RC by classification, RNN-based, attention mechanism, transformer based models, and RAG. 
+	- Attentive reader: Uses BiLSTM to capture contextual embedding for each token. Uses cross-attention and trains to generate a probability distribution to identify the start and end positions of the answer span in a passage. Output uses a softmax classifier for multiple choice questions
+	- Bidirectional Attention Flow (BiDAF): Output of encoding is an embedding vector for each token in the passage and question. the attention layer is passage-to-question and question-to-passage attention combined. The output computes probability distribution over the passage to predict the start and end of the text span that answers the query
+- why it exists: many NLP tasks can be reduced to a reading comprehension problem that requires IE
+- trade-off: 
+	- Attentive reader: unable to handle multi-hop reasoning and long passages
+	- BiDAF: 
+### <b><u>Benchmarks (SQuAD)</b></u>
+- what it is: a QA dataset for RC that has 3 gold answers for each answer. The two metrics are an Exact match or through F1
+- why it exists: to evaluate how well a model is at RC
+- trade-off: SQuAD is "almost solved" today. 
+### <b><u>Transformers vs LSTM</u></b>
+- what is is: BERT is the transformer used for RC.
+- why it exists: pretraining is a game changer that performs really well in SQuAD metrics. 
+### <b><u>Why RC isn't solved</u></b>
+- what it is: RC isn't solved due to hallucinations and a lack of guarantee to be up to date with facts. There are also ambiguity and reasoning challenges. 
+- why it exists: Current systems perform poorly on out of domain questions or trick questions. Systems trained on one data sent can't generalize to other datasets
+### <b><u>Open-domain QA (DrQA), KB-QA</u></b>
+- what it is: a much more challenging but more practical problem. 
+	- DrQA: takes a large collection of documents and produces an answer in an attempt to scale up RC in open-domain QA
+	- Knowledgebase QA: uses Resource Description Framework which is a fundamental data structure used in knowledge bases for semantic Web and ontologies. 
+### <b><u>Dialogue vs QA, components, challenges</u></b>
+- what is is: Dialogue is multi-turn, context-sensitive, task-oriented, and/or open-domain. The core components are user input processing, dialogue management, NLU, backend integration and knowledgebase, natural language generation, and the user feedback loop
+- why it exists: to have systems designed to interact with users through natural language
+- trade-off: Difficult to implement due to linguistic dynamics, knowledge and information being limited, and to system engineering being challenging
+### <b><u>Linguistic dynamics, turns, speech acts, grounding</u></b>
+- what it is: The way humans have conversations. There is a turn structure as if it were a game where each player takes turns. 
+	- Speech acts: function of an utterance or what the speaker is doing by saying something. 
+		- Constative: answering, claiming, confirming, denying, disagreeing, stating
+		- Directive: advising, asking, forbidding, inviting, ordering, requesting
+		- Commissives: promising, planning, vowing, betting, opposing
+		- Acknowledgements: apologizing, greeting, thanking 
+	- Grounding: acknowledging the listener has understood the speaker
+### <b><u>Design methods: rule/frame/corpus/LLM</u></b>
+- what it is / why it exists / trade off:
+	- rule-based: hand crafted rules / cheap and safe / not flexible
+	- frame-based: structured representation using frames and slots / useful for task-oriented dialogues
+	- corpus-based: uses ML and IR to learn from interaction datasets / cheap in terms of engineering / expensive in terms of data and computation
+	- LLM: reasoning, NLU, Agentic AI
+### <b><u>Frames, slots, GUS</u></b>
+- what it is: 
+	- Frames: data structure that represents a stereotyped situation for knowledge representation
+	- Slots: the variable, properties, or components that define the frame
+	- Genial Understanding System: a frame-based system that contains one or more frames. 
+- why it exists: 
+	- Frames: to represent the overall knowledge structure
+	- Slots: to have values and defaults that define frames
+	- GUS: designed to help a user complete a task
+### <b><u>Corpus-based, Seq2Seq</u></b>
+- what it is: shift from hard-coded rule-based method to data-driven method using ML and IR. Seq2Seq is end-to-end dialogue generation by transforming a user dialogue turn into a response by the RNN/LSTM neural system
+- why it exists: Precursor to modern neural ranking and RAG
+- trade-off: 
+	- Seq2Seq: lack of diversity, consistency, knowledge, empathy
+### <b><u>Empathy</u></b>
+- why it exists: models without empathy might give the user a bad experience
+### <b><u>LLM limits/LLMs in TOD</u></b>
+- what it is: LLM is non-deterministic. It struggles with multi-turn retention, state and goal updates and hallucinates. 
+### <b><u>Task-oriented DS, DST, policy</u></b>
+- what it is: Dialogue acts (speech acts + grounding), slot filling w/ ML, Automatic Speech Recognition, Dialog State Tracker (maps partial dialogues into dialogue states), dialog policy, Natural Language Generation and Text to Speech
+### <b><u>Evaluation</u></b>
+- Chatbots: Human evaluation / time consuming
+- Task-based Dialogue systems: slot error rate for a sentence, end-to-end evaluation, efficiency cost, quality cost
 
 > [!question] Confusions & Questions
 > - 
