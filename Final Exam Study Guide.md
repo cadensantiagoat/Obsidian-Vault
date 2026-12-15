@@ -317,7 +317,24 @@ updated: 12/10/2026, 17:55
 - what it is: RDF Schema which is a semantic extension of RDF that provides arbitrary graph facts and allows defining classes, subclasses, and property relationships
 - why it exists: it not only stores data but describes the relationships between entities. it also allows inference systems to deduce new facts logically due to semantic expressiveness. 
 ### <b><u>DL vs FOL, components, DL family (ALC, SHOIN...)</u></b>
-
+- what it is:
+	- First-Order Predicate Logic (FOL): quantifiers apply strictly to individual objects, not to predicates or sets. it consists of constants, variables, functions, predicates that return T/F, and quantifiers
+	- Description Logics (DL): a family of formal knowledge representation languages that provide a logical foundation for representing and reasoning about knowledge. It's components are concepts, individuals, roles, and assertions and axioms
+- why it exists: 
+	- FOL: high expressive power
+	- DL: Decidable
+- trade-off:
+	- FOL: semi-decidability and undecidability
+	- DL: more restricted since it does not allow arbitrary FOL-style combination sof variable and predicates
+### <b><u>Open vs closed world</u></b>
+- what it is:
+	- Open-world assumption (OWA): if a statement is not entailed by the knowledge base then it isn't necessarily false but could be unknown
+	- Closed-world Assumption (CWA): if a statement can't be derived from the KB than it is assumed to be false
+### <b><u>DL reasoning tasks; Tableau</u></b>
+- concept satisfiability: can a concept have any instances?
+- subsumption does every C belong o D?
+- instance checking: is individual *a* an instance of C
+- KB consistency: is there at least one model of the KB?
 
 > [!question] Confusions & Questions
 > - 
