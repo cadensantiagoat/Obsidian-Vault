@@ -285,6 +285,23 @@ updated: 12/10/2026, 17:55
 ### <b><u>Evaluation</u></b>
 - Chatbots: Human evaluation / time consuming
 - Task-based Dialogue systems: slot error rate for a sentence, end-to-end evaluation, efficiency cost, quality cost
+## Day 5
+### <b><u>Ontology in Philosophy vs computing</u></b>
+- what it is:
+	- philosophy: study of being, classification of being, existence, reality
+	- computing: a formal specification of a shared conceptualization within a specific domain
+- why it exists:
+	- philosophy: used to be the study of fundamental and intellectual questions
+	- computing: so that systems can understand and reason about them
+### <b><u>Why ontologies; applications</u></b>
+- what it is: can be a shared semantic foundation. it also has knowledge reuse and a shared understanding
+- why it exists: it provides common vocabulary and constraints that hold across the applications
+### <b><u>Semantic Web Stack</u></b>
+- Resource Description Framework (RDF) stores data
+- Web Ontology Language (OWL) defines meaning, reasoner infers facts
+- SPARQL queries results
+### <b><u>Ontologies -> KBs, DB vs KB, standards</u></b>
+
 
 > [!question] Confusions & Questions
 > - 
