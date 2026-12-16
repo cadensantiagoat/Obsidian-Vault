@@ -335,6 +335,39 @@ updated: 12/10/2026, 17:55
 - subsumption does every C belong o D?
 - instance checking: is individual *a* an instance of C
 - KB consistency: is there at least one model of the KB?
+### Day 5
+### <b><u>OWL pupose, principles/profiles, reasoning, pros/cons</u></b>
+- what it is: Web Ontology Language (OWL) is for representing rich domain knowledge with formally defined semantics
+- principles: 
+	- Open World Assumption (OWA)
+	- Non-unique names (NUNA)
+		- different URIs/names does not imply distinct entities unless explicitly stated
+	- Automated inference
+- reasoning: "a PetOwner is a Person who owns at least one Animal"
+- pros: 
+	- constructs ontologies describing the domains
+	- knowledge representation with semantics and logical inference
+		- describes concepts
+		- gives meaning
+		- derives new facts via inference
+- cons:
+	- limitations in expressivity
+	- syntax problems
+	- problems with the semantics
+### <b><u>SPARQL</u></b>
+- what it is: the standard W3C query language for RDF graphs that is similar to SQL but for RDF graph
+- why it exists: to be able to get the knowledge that you want to retrieve
+### <b><u>Building ontologies vs KBs</u></b>
+- what is is: 
+	- Ontology: building a Terminological Box (Tbox); classes, properties, constraints, axioms and adding an Assertion box (Abox); instances, facts, data nodes, inference to the Tbox
+	- Knowledge Base: 
+		- data extraction and mapping
+		- entity resolution and linking
+		- validation with SHACL
+		- load into a triplestore
+		- reasoning and querying
+### <b><u>Knowledge graphs</u></b>
+
 
 > [!question] Confusions & Questions
 > - 
