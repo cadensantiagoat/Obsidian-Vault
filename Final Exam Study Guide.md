@@ -374,7 +374,22 @@ updated: 12/10/2026, 17:55
 - why it exists: fast retrieval due to no native DL/OWL reasoning
 ### <b><u>Why KBs with LLMs; integration</u></b>
 - what it is: We use KBs with LLMs since knowledgebases can be updated without retraining the model. The model in parametric memory freezes after training. we can also have private and proprietary business data and knowledge without the LLM having all domain knowledge. 
-
+### <b><u>GraphRAG vs RAG; pipeline</u></b>
+- what it is: 
+	- RAG: vector database from documents
+		- User natural language query
+		- LLM interprets questions and determines database query
+		- Midleware/agent/application validates query
+		- DBMS returns query results to LLM for interpretation and explanation
+		- user receives an answer
+	- GraphRAG: replaces or augments vector search by structuring unstructured text into a knowledge graph.
+		1. Offline indexing (graph construction)
+		2. Online query modalities (retrieval and generation)
+			- local search
+			- global search
+- why it exists: 
+	- GraphRAG: it bridges the gap between LLMs and Knowledge Graphs
+- trade-off: high indexing cost and high overhead for simple queries
 
 > [!question] Confusions & Questions
 > - 
