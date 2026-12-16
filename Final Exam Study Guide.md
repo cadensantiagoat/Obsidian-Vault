@@ -367,6 +367,13 @@ updated: 12/10/2026, 17:55
 		- load into a triplestore
 		- reasoning and querying
 ### <b><u>Knowledge graphs</u></b>
+- what it is: the graph topology of synthesizing the concepts of semantic networks, frames, classes
+- why it exists: it has enterprise scale implementation that combines semantic models with actual instance data and enforces strict mathematical Description Logic (DL) and global identifiers (URIs)
+### <b><u>Neo4j vs OWL/SPARQL</u></b>
+- what it is: graph database that uses labeled property graphs. no DL/OWL so you need to integrate it
+- why it exists: fast retrieval due to no native DL/OWL reasoning
+### <b><u>Why KBs with LLMs; integration</u></b>
+- what it is: We use KBs with LLMs since knowledgebases can be updated without retraining the model. The model in parametric memory freezes after training. we can also have private and proprietary business data and knowledge without the LLM having all domain knowledge. 
 
 
 > [!question] Confusions & Questions
