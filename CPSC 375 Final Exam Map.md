@@ -18,10 +18,10 @@ updated: 12/17/2026, 20:00
 - ![[CPSC375_FinalExamStudyGuide_Fall2026.pdf]]
 - Slides: [[CPSC375_W08W10_L09_KNN_DistanceMetrics.pdf|KNN deck]] · [[CPSC375_W12_L10_k-means-clustering.pdf|k-means deck]] · [[CPSC375_W13_L11_EvaluationMetricsClassification.pdf|Eval deck]] · [[CPSC375_W14_L13_TextAnalysis-Classification.pdf|Text deck]]
 - My copies of the in-class demos (Google Drive → My Drive):
-	- **NB9** `Copy of ProfSoodW10L10NB9-knn` → [Colab](https://colab.research.google.com/drive/1WUcYmaPx74s_Ygi3InDBYBMWRAXEKZMI)
-	- **NB10** `Copy of ProfSoodW11L10NB10-KNN_DistanceMetrics` → [Colab](https://colab.research.google.com/drive/1Qag2U3m38H0zzMvj6J5nSs2SuzOBKykB)
-	- **NB11** `Copy of ProfSoodW12L11NB11-KMeanClustering` → [Colab](https://colab.research.google.com/drive/1tVDfQEQah29pMYSh4mkXqP7S7G0VagA_)
-	- **NB12** `Copy of ProfSoodW13L12NB12-EvaluationMetrics` → [Colab](https://colab.research.google.com/drive/1jf3BIamNP4ePs7Tr5hI6Jxo1dRUzJLaE)
+	- **NB9** `KNN.ipynb` → [Colab](https://colab.research.google.com/drive/1WUcYmaPx74s_Ygi3InDBYBMWRAXEKZMI)
+	- **NB10** `KNN Distance Metrics.ipynb` → [Colab](https://colab.research.google.com/drive/1Qag2U3m38H0zzMvj6J5nSs2SuzOBKykB)
+	- **NB11** `K-Means Clustering.ipynb` → [Colab](https://colab.research.google.com/drive/1tVDfQEQah29pMYSh4mkXqP7S7G0VagA_)
+	- **NB12** `Evaluation Metrics.ipynb` → [Colab](https://colab.research.google.com/drive/1jf3BIamNP4ePs7Tr5hI6Jxo1dRUzJLaE)
 	- ⚠️ No text-classification demo was posted. The text code in [[375 Final - Code Cookbook#5. Text]] is built from slides 18–20 and tested.
 - Homework (the study guide calls this the best prep): `CPSC-375/Homework_6_KNN/Homework6_udpated.ipynb`, `CPSC-375/Homework_7_KNN_EvaluationMetrics/Homework7.ipynb`
 
